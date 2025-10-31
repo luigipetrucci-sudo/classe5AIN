@@ -1,7 +1,7 @@
-# spaghetti aglio, olio e peperoncino
+r# spaghetti aglio, olio e peperoncino
 il nostro piatto preferito
 ## ingredienti
 * spaghetti 
 * aglio
-* olio
+* olio extra vergine d'oliva
 * peperoncino 
